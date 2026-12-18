@@ -1,4 +1,4 @@
 # Sample
 
-status: draft
-version: 1
+status: reviewed
+version: 2
